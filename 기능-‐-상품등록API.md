@@ -17,3 +17,11 @@
 - @RestControllerAdvice 
 여기서 전역적으로 예외처리를 하기 위해서는 @RestControllerAdvice 사용하는 것이다. 
 
+ @Valid실패할 때 발생하는 예외는 MethodArgumentNotValidException 로 해당 예외가 발생하면 지정한 메세지를 받을 수 있는 지 확인해보았다. 
+
+실행 : @NotEmpty(message = "상품코드는 필수 값입니다.") 상품코드 ""로 /product호출 
+결과 : "statusCode": 400,
+      "message": "상품코드는 필수 값입니다."
+
+
+
