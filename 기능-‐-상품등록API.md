@@ -12,7 +12,8 @@
        "error": "Bad Request" 가 나오게 된다. 
 
 
-이렇게 기본적으로 지정된 상태코드와 에러메세지가 아닌 정확하게 메세지를 전달하기 위해서는 예외처리하는 방법 2가지가 있다. 
-@ExceptionHandler
+이렇게 기본적으로 지정된 상태코드와 에러메세지가 아닌 정확하게 메세지를 전달하기 위해서는 예외처리하는 방법이 있다. 
+@ExceptionHandler : 이것만 쓰면 각 컨트롤러마다 메서드를 작성해주어야함
 @RestControllerAdvice 
+여기서 전역적으로 예외처리를 하기 위해서는 @RestControllerAdvice 사용하는 것이다. 
 
