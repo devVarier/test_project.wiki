@@ -25,5 +25,7 @@
 
 2. 지정한 응답상태로 나올 수 있는지 (ErrorCode 관리 )
 
+ErrorCode 관리는 enum
+
 
 
